@@ -1,18 +1,21 @@
+@font-face {
+    font-family: 'MyCustomFont';
+    src: url('MyFont.ttf') format('truetype');
+}
+
 body {
     background-color: #071426;
     color: #E2E8F0;
     margin: 0;
-    font-family: Myfont.ttf, sans-serif;
+    font-family: 'MyCustomFont', sans-serif;
 }
 
 header {
     background-color: #102442;
     color: #FFFFFF;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
     padding: 16px 20px;
     font-size: 14px;
 }
@@ -30,10 +33,4 @@ h1 {
     padding-left: 10px;
     margin-left: 5px;
 }
-
-@font-face {
-      font-family: 'MyCustomFont';
-      src: url('my-font.ttf') format('truetype');
-}
-
 
