@@ -2,7 +2,7 @@ body {
     background-color: #071426;
     color: #E2E8F0;
     margin: 0;
-    font-family: AnnotationM, sans-serif;
+    font-family: Myfont.ttf, sans-serif;
 }
 
 header {
@@ -30,3 +30,10 @@ h1 {
     padding-left: 10px;
     margin-left: 5px;
 }
+
+@font-face {
+      font-family: 'MyCustomFont';
+      src: url('my-font.ttf') format('truetype');
+}
+
+
