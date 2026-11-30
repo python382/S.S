@@ -4,16 +4,16 @@
 }
 
 body {
-    background-color: #181412;
-    color: #EFE6D8;
+    background-color: #070D19;
+    color: #E6EEF8;
     margin: 0;
     font-family: 'MyCustomFont', system-ui, sans-serif;
 }
 
 header {
-    background-color: #241D19;
-    color: #EFE6D8;
-    border-bottom: 1px solid #3A2E28;
+    background-color: #0E1A2F;
+    color: #F0F6FF;
+    border-bottom: 1px solid #1E3354;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -22,13 +22,13 @@ header {
 }
 
 h1 {
-    color: #E6B85C;
+    color: #7CC4FA;
     padding-left: 10px;
     margin-left: 5px;
 }
 
 h2, h3 {
-    color: #E6B85C;
+    color: #7CC4FA;
 }
 
 ul, ol {
@@ -42,5 +42,5 @@ li {
 }
 
 li::marker {
-    color: #D97757;
+    color: #38BDF8;
 }
