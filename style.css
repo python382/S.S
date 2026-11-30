@@ -6,20 +6,21 @@
 body {
     background-color: #070D19;
     background-image:
-        linear-gradient(rgba(7, 13, 25, 0.72), rgba(7, 13, 25, 0.82)),
-        url('image.jpg');
+        linear-gradient(rgba(7, 13, 25, 0.78), rgba(7, 13, 25, 0.86)),
+        url('bgImage.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    color: #E6EEF8;
+    color: #E8EEF9;
     margin: 0;
     font-family: 'MyCustomFont', system-ui, sans-serif;
 }
 
 header {
-    background-color: rgba(14, 26, 47, 0.9);
-    color: #F0F6FF;
-    border-bottom: 1px solid #1E3354;
+    background-color: rgba(11, 20, 38, 0.88);
+    backdrop-filter: blur(8px);
+    color: #F4F7FF;
+    border-bottom: 1px solid rgba(124, 196, 250, 0.2);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -28,13 +29,13 @@ header {
 }
 
 h1 {
-    color: #7CC4FA;
+    color: #82C8FF;
     padding-left: 10px;
     margin-left: 5px;
 }
 
 h2, h3 {
-    color: #7CC4FA;
+    color: #D8B4FE;
 }
 
 ul, ol {
@@ -48,5 +49,5 @@ li {
 }
 
 li::marker {
-    color: #38BDF8;
+    color: #60A5FA;
 }
