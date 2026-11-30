@@ -4,16 +4,22 @@
 }
 
 body {
-    background-color: #181825;
-    color: #CDD6F4;
+    background-color: #070D19;
+    background-image:
+        linear-gradient(rgba(7, 13, 25, 0.72), rgba(7, 13, 25, 0.82)),
+        url('NavyBlueNightSky.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #E6EEF8;
     margin: 0;
     font-family: 'MyCustomFont', system-ui, sans-serif;
 }
 
 header {
-    background-color: #242438;
-    color: #F5E0DC;
-    border-bottom: 1px solid #313244;
+    background-color: rgba(14, 26, 47, 0.9);
+    color: #F0F6FF;
+    border-bottom: 1px solid #1E3354;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -22,13 +28,13 @@ header {
 }
 
 h1 {
-    color: #F5C2E7;
+    color: #7CC4FA;
     padding-left: 10px;
     margin-left: 5px;
 }
 
 h2, h3 {
-    color: #F5C2E7;
+    color: #7CC4FA;
 }
 
 ul, ol {
@@ -42,5 +48,5 @@ li {
 }
 
 li::marker {
-    color: #FAB387;
+    color: #38BDF8;
 }
