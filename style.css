@@ -4,14 +4,14 @@
 }
 
 body {
-    background-color: #071426;
-    color: #E2E8F0;
+    background-color: #1A0707;
+    color: #F2E2E2;
     margin: 0;
     font-family: 'MyCustomFont', sans-serif;
 }
 
 header {
-    background-color: #102442;
+    background-color: #0D2B27;
     color: #FFFFFF;
     display: flex;
     justify-content: space-between;
@@ -21,7 +21,7 @@ header {
 }
 
 h2, h3 {
-    color: #93C5FD;
+    color: #FCA5A5;
 }
 
 li {
@@ -30,7 +30,7 @@ li {
 }
 
 h1 {
-    color: #93C5FD;
+    color: #FCA5A5;
     padding-left: 10px;
     margin-left: 5px;
 }
