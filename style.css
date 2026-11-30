@@ -4,15 +4,16 @@
 }
 
 body {
-    background-color: #1A0707;
-    color: #F2E2E2;
+    background-color: #181412;
+    color: #EFE6D8;
     margin: 0;
-    font-family: 'MyCustomFont', sans-serif;
+    font-family: 'MyCustomFont', system-ui, sans-serif;
 }
 
 header {
-    background-color: #0D2B27;
-    color: #FFFFFF;
+    background-color: #241D19;
+    color: #EFE6D8;
+    border-bottom: 1px solid #3A2E28;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -20,18 +21,26 @@ header {
     font-size: 14px;
 }
 
-h2, h3 {
-    color: #FCA5A5;
-}
-
-li {
-    font-size: 1.25rem;
-    line-height: 1.6;
-}
-
 h1 {
-    color: #FCA5A5;
+    color: #E6B85C;
     padding-left: 10px;
     margin-left: 5px;
 }
 
+h2, h3 {
+    color: #E6B85C;
+}
+
+ul, ol {
+    max-width: 75ch;
+}
+
+li {
+    font-size: 1.25rem;
+    line-height: 1.65;
+    margin-bottom: 8px;
+}
+
+li::marker {
+    color: #D97757;
+}
