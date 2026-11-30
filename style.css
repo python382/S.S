@@ -7,7 +7,7 @@ body {
     background-color: #070D19;
     background-image:
         linear-gradient(rgba(7, 13, 25, 0.72), rgba(7, 13, 25, 0.82)),
-        url('NavyBlueNightSky.jpg');
+        url('image.jpg');
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
